@@ -18,7 +18,6 @@ const Navbar = () => (
         <a href="#workflow" className="hover:text-foreground transition-colors">Workflow</a>
         <a href="#features" className="hover:text-foreground transition-colors">Features</a>
         <a href="#about" className="hover:text-foreground transition-colors">About</a>
-        <a href="#team" className="hover:text-foreground transition-colors">Team</a>
         <a href="#contact" className="hover:text-foreground transition-colors">Contact</a>
       </div>
       <Button size="sm">Get Early Access</Button>
