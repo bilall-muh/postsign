@@ -13,33 +13,21 @@ const team = [
     bio: "AI/NLP engineer with 10+ years building document intelligence systems.",
     initials: "PS",
   },
-  {
-    name: "David Chen",
-    role: "Head of Product",
-    bio: "Previously led CLM products at a top legal-tech company. User-experience obsessed.",
-    initials: "DC",
-  },
-  {
-    name: "Sarah Williams",
-    role: "Head of Customer Success",
-    bio: "Helped 200+ legal teams adopt contract tech. Knows the pain points inside out.",
-    initials: "SW",
-  },
 ];
 
 const TeamSection = () => (
-  <section id="team" className="py-24">
+  <section className="py-16">
     <div className="container">
-      <div className="text-center max-w-2xl mx-auto mb-16">
+      <div className="text-center max-w-2xl mx-auto mb-12">
         <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">Our Team</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">
           Built by people who lived the problem
         </h2>
         <p className="text-muted-foreground text-lg">
-          Legal ops veterans, AI engineers, and product builders united by one goal — making contracts actionable.
+          Legal ops veterans and AI engineers united by one goal — making contracts actionable.
         </p>
       </div>
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div className="grid sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
         {team.map((member, i) => (
           <div
             key={i}
