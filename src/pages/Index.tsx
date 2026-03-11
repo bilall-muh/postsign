@@ -146,7 +146,7 @@ const FeaturesSection = () => (
       <div className="text-center max-w-2xl mx-auto mb-16">
         <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">Features</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">Everything you need post-signature</h2>
-        <p className="text-muted-foreground text-lg">LIVELAW handles the entire lifecycle from extraction to execution.</p>
+        <p className="text-muted-foreground text-lg">LexaFlow handles the entire lifecycle from extraction to execution.</p>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {features.map((f, i) => (
