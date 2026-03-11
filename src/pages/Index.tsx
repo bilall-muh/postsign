@@ -1,6 +1,9 @@
 import { FileText, Brain, CheckCircle, Users, Shield, Bell, ArrowRight, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-abstract.jpg";
+import AboutSection from "@/components/AboutSection";
+import TeamSection from "@/components/TeamSection";
+import ContactSection from "@/components/ContactSection";
 
 const Navbar = () => (
   <nav className="fixed top-0 left-0 right-0 z-50 glass-card border-t-0 border-x-0 rounded-none">
@@ -14,7 +17,9 @@ const Navbar = () => (
       <div className="hidden md:flex items-center gap-8 text-sm text-muted-foreground">
         <a href="#workflow" className="hover:text-foreground transition-colors">Workflow</a>
         <a href="#features" className="hover:text-foreground transition-colors">Features</a>
-        <a href="#users" className="hover:text-foreground transition-colors">For Teams</a>
+        <a href="#about" className="hover:text-foreground transition-colors">About</a>
+        <a href="#team" className="hover:text-foreground transition-colors">Team</a>
+        <a href="#contact" className="hover:text-foreground transition-colors">Contact</a>
       </div>
       <Button size="sm">Get Early Access</Button>
     </div>
@@ -243,6 +248,9 @@ const Index = () => {
       <WorkflowSection />
       <FeaturesSection />
       <UsersSection />
+      <AboutSection />
+      <TeamSection />
+      <ContactSection />
       <CTASection />
       <Footer />
     </div>
