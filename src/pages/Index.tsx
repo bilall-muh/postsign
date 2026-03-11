@@ -1,6 +1,9 @@
 import { FileText, Brain, CheckCircle, Users, Shield, Bell, ArrowRight, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-abstract.jpg";
+import AboutSection from "@/components/AboutSection";
+import TeamSection from "@/components/TeamSection";
+import ContactSection from "@/components/ContactSection";
 
 const Navbar = () => (
   <nav className="fixed top-0 left-0 right-0 z-50 glass-card border-t-0 border-x-0 rounded-none">
