@@ -55,7 +55,7 @@ const ContactSection = () => {
               We'd love to hear from you
             </h2>
             <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
-              Have questions about LIVELAW? Want to share feedback or request a feature? Drop us a message and our team will get back to you promptly.
+              Have questions about LexaFlow? Want to share feedback or request a feature? Drop us a message and our team will get back to you promptly.
             </p>
             <div className="space-y-4">
               <div className="glass-card p-5 flex items-center gap-4">
