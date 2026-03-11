@@ -179,7 +179,7 @@ const UsersSection = () => (
         <div>
           <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">Built For</p>
           <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">Teams that care about contract follow-through</h2>
-          <p className="text-muted-foreground text-lg mb-8">From legal ops to procurement, LIVELAW gives every stakeholder visibility into what's due, who owns it, and what's at risk.</p>
+          <p className="text-muted-foreground text-lg mb-8">From legal ops to procurement, LexaFlow gives every stakeholder visibility into what's due, who owns it, and what's at risk.</p>
           <Button size="lg" className="gap-2 glow-teal">
             Start Free <ArrowRight className="w-4 h-4" />
           </Button>
