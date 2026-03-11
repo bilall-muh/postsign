@@ -64,7 +64,7 @@ const ContactSection = () => {
                 </div>
                 <div>
                   <p className="font-display font-semibold text-sm">Email us</p>
-                  <p className="text-muted-foreground text-sm">hello@livelaw.io</p>
+                  <p className="text-muted-foreground text-sm">hello@lexaflow.io</p>
                 </div>
               </div>
               <div className="glass-card p-5 flex items-center gap-4">
