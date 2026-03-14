@@ -153,16 +153,20 @@ const FeaturesSection = () => (
         <p className="text-muted-foreground text-lg">PostSign handles the entire lifecycle from extraction to execution.</p>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {features.map((f, i) => (
-          <div key={i} className="glass-card p-8 hover:border-primary/30 transition-colors group">
-            <div className="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
-              <f.icon className="w-6 h-6 text-primary" />
-            </div>
-            <h3 className="font-display text-lg font-semibold mb-2">{f.title}</h3>
-            <p className="text-muted-foreground leading-relaxed text-sm">{f.desc}</p>
-          </div>
-        ))}
-      </div>
+         {features.map((f, i) => (
+           <div
+             key={i}
+             className="glass-card p-8 hover:border-primary/30 transition-all duration-300 group opacity-0 animate-fade-up"
+             style={{ animationDelay: `${i * 120}ms`, animationFillMode: 'forwards' }}
+           >
+             <div className="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
+               <f.icon className="w-6 h-6 text-primary" />
+             </div>
+             <h3 className="font-display text-lg font-semibold mb-2">{f.title}</h3>
+             <p className="text-muted-foreground leading-relaxed text-sm">{f.desc}</p>
+           </div>
+         ))}
+       </div>
     </div>
   </section>
 );
