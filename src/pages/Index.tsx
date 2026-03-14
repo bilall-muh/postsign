@@ -113,20 +113,24 @@ const WorkflowSection = () => (
         <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">Workflow</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">From PDF to tracked action in minutes</h2>
       </div>
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {workflowSteps.map((step, i) => (
-          <div key={i} className="glass-card p-8 group hover:glow-teal-sm transition-all duration-300">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-                <step.icon className="w-5 h-5 text-primary" />
-              </div>
-              <span className="text-xs font-display font-semibold text-muted-foreground uppercase tracking-wider">Step {i + 1}</span>
-            </div>
-            <h3 className="font-display text-xl font-semibold mb-2">{step.label}</h3>
-            <p className="text-muted-foreground">{step.desc}</p>
-          </div>
-        ))}
-      </div>
+       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+         {workflowSteps.map((step, i) => (
+           <div
+             key={i}
+             className="glass-card p-8 group hover:glow-teal-sm transition-all duration-300 opacity-0 animate-fade-up"
+             style={{ animationDelay: `${i * 120}ms`, animationFillMode: 'forwards' }}
+           >
+             <div className="flex items-center gap-3 mb-4">
+               <div className="w-10 h-10 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+                 <step.icon className="w-5 h-5 text-primary" />
+               </div>
+               <span className="text-xs font-display font-semibold text-muted-foreground uppercase tracking-wider">Step {i + 1}</span>
+             </div>
+             <h3 className="font-display text-xl font-semibold mb-2">{step.label}</h3>
+             <p className="text-muted-foreground">{step.desc}</p>
+           </div>
+         ))}
+       </div>
     </div>
   </section>
 );
