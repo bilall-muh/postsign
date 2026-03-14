@@ -60,7 +60,7 @@ const HeroSection = () => (
       </div>
       <div className="relative hidden lg:block">
         <div className="gradient-border rounded-2xl overflow-hidden glow-teal">
-          <img src={heroImage} alt="LexaFlow contract intelligence" className="w-full rounded-2xl" />
+          <img src={heroImage} alt="PostSign contract intelligence" className="w-full rounded-2xl" />
         </div>
       </div>
     </div>
