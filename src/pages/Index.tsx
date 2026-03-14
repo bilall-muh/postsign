@@ -12,7 +12,7 @@ const Navbar = () => (
         <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
           <Zap className="w-4 h-4 text-primary-foreground" />
         </div>
-        <span className="font-display font-bold text-xl text-foreground">LexaFlow</span>
+        <span className="font-display font-bold text-xl text-foreground">PostSign</span>
       </div>
       <div className="hidden md:flex items-center gap-8 text-sm text-muted-foreground">
         <a href="#workflow" className="hover:text-foreground transition-colors">Workflow</a>
@@ -42,7 +42,7 @@ const HeroSection = () => (
           <span className="text-gradient">tracked action</span>
         </h1>
         <p className="text-lg text-muted-foreground max-w-lg leading-relaxed">
-          LexaFlow extracts obligations, assigns owners, tracks deadlines, and sends reminders — so nothing falls through the cracks after signing.
+          PostSign extracts obligations, assigns owners, tracks deadlines, and sends reminders — so nothing falls through the cracks after signing.
         </p>
         <div className="flex flex-wrap gap-4">
           <Button size="lg" className="gap-2 glow-teal">
@@ -60,7 +60,7 @@ const HeroSection = () => (
       </div>
       <div className="relative hidden lg:block">
         <div className="gradient-border rounded-2xl overflow-hidden glow-teal">
-          <img src={heroImage} alt="LexaFlow contract intelligence" className="w-full rounded-2xl" />
+          <img src={heroImage} alt="PostSign contract intelligence" className="w-full rounded-2xl" />
         </div>
       </div>
     </div>
@@ -113,20 +113,24 @@ const WorkflowSection = () => (
         <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">Workflow</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">From PDF to tracked action in minutes</h2>
       </div>
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {workflowSteps.map((step, i) => (
-          <div key={i} className="glass-card p-8 group hover:glow-teal-sm transition-all duration-300">
-            <div className="flex items-center gap-3 mb-4">
-              <div className="w-10 h-10 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
-                <step.icon className="w-5 h-5 text-primary" />
-              </div>
-              <span className="text-xs font-display font-semibold text-muted-foreground uppercase tracking-wider">Step {i + 1}</span>
-            </div>
-            <h3 className="font-display text-xl font-semibold mb-2">{step.label}</h3>
-            <p className="text-muted-foreground">{step.desc}</p>
-          </div>
-        ))}
-      </div>
+       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+         {workflowSteps.map((step, i) => (
+           <div
+             key={i}
+             className="glass-card p-8 group hover:glow-teal-sm transition-all duration-300 opacity-0 animate-fade-up"
+             style={{ animationDelay: `${i * 120}ms`, animationFillMode: 'forwards' }}
+           >
+             <div className="flex items-center gap-3 mb-4">
+               <div className="w-10 h-10 rounded-lg bg-primary/10 border border-primary/20 flex items-center justify-center group-hover:bg-primary/20 transition-colors">
+                 <step.icon className="w-5 h-5 text-primary" />
+               </div>
+               <span className="text-xs font-display font-semibold text-muted-foreground uppercase tracking-wider">Step {i + 1}</span>
+             </div>
+             <h3 className="font-display text-xl font-semibold mb-2">{step.label}</h3>
+             <p className="text-muted-foreground">{step.desc}</p>
+           </div>
+         ))}
+       </div>
     </div>
   </section>
 );
@@ -146,19 +150,23 @@ const FeaturesSection = () => (
       <div className="text-center max-w-2xl mx-auto mb-16">
         <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">Features</p>
         <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">Everything you need post-signature</h2>
-        <p className="text-muted-foreground text-lg">LexaFlow handles the entire lifecycle from extraction to execution.</p>
+        <p className="text-muted-foreground text-lg">PostSign handles the entire lifecycle from extraction to execution.</p>
       </div>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {features.map((f, i) => (
-          <div key={i} className="glass-card p-8 hover:border-primary/30 transition-colors group">
-            <div className="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
-              <f.icon className="w-6 h-6 text-primary" />
-            </div>
-            <h3 className="font-display text-lg font-semibold mb-2">{f.title}</h3>
-            <p className="text-muted-foreground leading-relaxed text-sm">{f.desc}</p>
-          </div>
-        ))}
-      </div>
+         {features.map((f, i) => (
+           <div
+             key={i}
+             className="glass-card p-8 hover:border-primary/30 transition-all duration-300 group opacity-0 animate-fade-up"
+             style={{ animationDelay: `${i * 120}ms`, animationFillMode: 'forwards' }}
+           >
+             <div className="w-12 h-12 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
+               <f.icon className="w-6 h-6 text-primary" />
+             </div>
+             <h3 className="font-display text-lg font-semibold mb-2">{f.title}</h3>
+             <p className="text-muted-foreground leading-relaxed text-sm">{f.desc}</p>
+           </div>
+         ))}
+       </div>
     </div>
   </section>
 );
@@ -179,7 +187,7 @@ const UsersSection = () => (
         <div>
           <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">Built For</p>
           <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">Teams that care about contract follow-through</h2>
-          <p className="text-muted-foreground text-lg mb-8">From legal ops to procurement, LexaFlow gives every stakeholder visibility into what's due, who owns it, and what's at risk.</p>
+          <p className="text-muted-foreground text-lg mb-8">From legal ops to procurement, PostSign gives every stakeholder visibility into what's due, who owns it, and what's at risk.</p>
           <Button size="lg" className="gap-2 glow-teal">
             Start Free <ArrowRight className="w-4 h-4" />
           </Button>
@@ -231,9 +239,9 @@ const Footer = () => (
         <div className="w-6 h-6 rounded bg-primary flex items-center justify-center">
           <Zap className="w-3 h-3 text-primary-foreground" />
         </div>
-        <span className="font-display font-bold text-foreground">LexaFlow</span>
+        <span className="font-display font-bold text-foreground">PostSign</span>
       </div>
-      <p className="text-sm text-muted-foreground">© 2026 LexaFlow. Contract operations, simplified.</p>
+      <p className="text-sm text-muted-foreground">© 2026 PostSign. Contract operations, simplified.</p>
     </div>
   </footer>
 );

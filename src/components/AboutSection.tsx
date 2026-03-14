@@ -32,12 +32,12 @@ const AboutSection = () => (
           </h2>
           <div className="space-y-4 text-muted-foreground leading-relaxed">
             <p>
-              LexaFlow was born from a simple frustration: contracts get signed, filed away, and forgotten. Critical
+              PostSign was born from a simple frustration: contracts get signed, filed away, and forgotten. Critical
               obligations, renewal dates, and compliance requirements slip through the cracks — costing companies
               millions.
             </p>
             <p>
-              Our team of legal-tech veterans and AI engineers built LexaFlow to bridge the gap between signing and
+              Our team of legal-tech veterans and AI engineers built PostSign to bridge the gap between signing and
               execution. We combine cutting-edge AI extraction with human oversight to ensure every contractual
               commitment is tracked, assigned, and fulfilled.
             </p>
