@@ -42,7 +42,7 @@ const HeroSection = () => (
           <span className="text-gradient">tracked action</span>
         </h1>
         <p className="text-lg text-muted-foreground max-w-lg leading-relaxed">
-          LexaFlow extracts obligations, assigns owners, tracks deadlines, and sends reminders — so nothing falls through the cracks after signing.
+          PostSign extracts obligations, assigns owners, tracks deadlines, and sends reminders — so nothing falls through the cracks after signing.
         </p>
         <div className="flex flex-wrap gap-4">
           <Button size="lg" className="gap-2 glow-teal">
