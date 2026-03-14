@@ -241,7 +241,7 @@ const Footer = () => (
         </div>
         <span className="font-display font-bold text-foreground">PostSign</span>
       </div>
-      <p className="text-sm text-muted-foreground">© 2026 LexaFlow. Contract operations, simplified.</p>
+      <p className="text-sm text-muted-foreground">© 2026 PostSign. Contract operations, simplified.</p>
     </div>
   </footer>
 );

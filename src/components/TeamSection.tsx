@@ -2,16 +2,16 @@ import { Linkedin } from "lucide-react";
 
 const team = [
   {
-    name: "Arjun Mehta",
+    name: "Bilal Muhammad",
     role: "Co-Founder & CEO",
-    bio: "Former legal ops lead at a Fortune 500. Obsessed with post-signature workflows.",
-    initials: "AM",
+    bio: "AI/ML Engineer with a passion for intelligent automation. Obsessed with post-signature workflows.",
+    initials: "BM",
   },
   {
-    name: "Priya Sharma",
+    name: "Muhammad Afzaal Afzal",
     role: "Co-Founder & CTO",
-    bio: "AI/NLP engineer with 10+ years building document intelligence systems.",
-    initials: "PS",
+    bio: "Full-stack developer with 5+ years building SaaS products that scale.",
+    initials: "MA",
   },
 ];
 
