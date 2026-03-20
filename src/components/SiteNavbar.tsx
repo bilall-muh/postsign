@@ -1,4 +1,4 @@
-import { Menu, Zap } from "lucide-react";
+import { Menu, Gavel } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
@@ -15,11 +15,11 @@ const SiteNavbar = () => {
   const [open, setOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 glass-card border-t-0 border-x-0 rounded-none">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-xl border-b border-border">
       <div className="container flex items-center justify-between h-16 gap-4">
         <a href="#" className="flex items-center gap-2">
           <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-            <Zap className="w-4 h-4 text-primary-foreground" />
+            <Gavel className="w-4 h-4 text-primary-foreground" />
           </div>
           <span className="font-display font-bold text-xl text-foreground">PostSign</span>
         </a>
@@ -33,7 +33,7 @@ const SiteNavbar = () => {
         </div>
 
         <div className="hidden md:block">
-          <Button size="sm" asChild>
+          <Button size="sm" className="rounded-xl" asChild>
             <a href="#contact">Get Started</a>
           </Button>
         </div>
@@ -45,11 +45,11 @@ const SiteNavbar = () => {
                 <Menu className="w-5 h-5" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[85vw] sm:max-w-sm border-border/60">
+            <SheetContent side="right" className="w-[85vw] sm:max-w-sm border-border">
               <div className="flex h-full flex-col">
                 <div className="flex items-center gap-2 border-b border-border pb-6">
                   <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-                    <Zap className="w-4 h-4 text-primary-foreground" />
+                    <Gavel className="w-4 h-4 text-primary-foreground" />
                   </div>
                   <span className="font-display font-bold text-xl text-foreground">PostSign</span>
                 </div>
@@ -60,14 +60,14 @@ const SiteNavbar = () => {
                       key={link.href}
                       href={link.href}
                       onClick={() => setOpen(false)}
-                      className="rounded-lg border border-transparent px-4 py-3 text-base font-medium text-foreground transition-colors hover:border-border hover:bg-secondary"
+                      className="rounded-xl border border-transparent px-4 py-3 text-base font-medium text-foreground transition-colors hover:border-border hover:bg-secondary"
                     >
                       {link.label}
                     </a>
                   ))}
                 </div>
 
-                <Button className="w-full" asChild>
+                <Button className="w-full rounded-xl" asChild>
                   <a href="#contact" onClick={() => setOpen(false)}>
                     Get Started
                   </a>

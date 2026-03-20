@@ -16,12 +16,12 @@ const team = [
 ];
 
 const AboutSection = () => (
-  <section id="about" className="py-24">
+  <section id="about" className="py-24 bg-secondary">
     <div className="container">
       <ScrollReveal>
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">About Us</p>
-          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">Who We Are</h2>
+          <p className="text-primary font-display font-semibold text-sm uppercase tracking-widest mb-3">About Us</p>
+          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4 tracking-tight">Who We Are</h2>
           <p className="text-muted-foreground leading-relaxed">
             PostSign was born from the frustration of watching signed contracts gather dust.
             We build tools that turn contract obligations into trackable, assignable work — so nothing slips through the cracks.
@@ -31,18 +31,18 @@ const AboutSection = () => (
 
       <div className="max-w-3xl mx-auto">
         <ScrollReveal>
-          <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-6 text-center">
+          <p className="text-primary font-display font-semibold text-sm uppercase tracking-widest mb-6 text-center">
             Our Team
           </p>
         </ScrollReveal>
         <div className="grid md:grid-cols-2 gap-8">
           {team.map((member, i) => (
             <ScrollReveal key={i} delay={i * 150}>
-              <div className="glass-card p-8 text-center hover:border-primary/30 transition-all duration-300 group">
+              <div className="bg-background rounded-xl border border-border p-8 text-center shadow-sm hover:shadow-md transition-all duration-300 group">
                 <div className="w-20 h-20 rounded-full bg-primary/10 border-2 border-primary/30 flex items-center justify-center mx-auto mb-5 group-hover:border-primary/60 transition-colors">
                   <span className="font-display text-2xl font-bold text-primary">{member.initials}</span>
                 </div>
-                <h3 className="font-display text-xl font-semibold mb-1">{member.name}</h3>
+                <h3 className="font-display text-xl font-semibold mb-1 tracking-tight">{member.name}</h3>
                 <p className="text-primary text-sm font-medium mb-3">{member.role}</p>
                 <p className="text-muted-foreground text-sm leading-relaxed">{member.desc}</p>
               </div>

@@ -15,20 +15,20 @@ const heroCards = [
 const floatClasses = ["animate-float", "animate-float-delayed", "animate-float"] as const;
 
 const HeroSection = () => (
-  <section className="relative min-h-screen flex items-center pt-16 overflow-hidden">
+  <section className="relative min-h-screen flex items-center pt-16 overflow-hidden hero-gradient">
     <div className="absolute inset-0 opacity-20">
       <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-[120px]" />
       <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-primary/10 rounded-full blur-[100px]" />
     </div>
     <div className="container relative grid lg:grid-cols-2 gap-12 items-center">
       <div className="space-y-8">
-        <h1 className="font-display text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight">
+        <h1 className="font-display text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight text-slate-50">
           Transform Contracts Into <span className="text-gradient">Managed Work</span>
         </h1>
-        <p className="text-lg text-muted-foreground max-w-lg leading-relaxed">
+        <p className="text-lg text-slate-400 max-w-lg leading-relaxed">
           Extract obligations, assign tasks, and track execution from your signed contracts automatically
         </p>
-        <Button size="lg" className="gap-2 glow-teal" asChild>
+        <Button size="lg" className="gap-2 rounded-xl shadow-md" asChild>
           <a href="#contact">
             Get Started <ArrowRight className="w-4 h-4" />
           </a>
@@ -36,9 +36,13 @@ const HeroSection = () => (
       </div>
       <div className="hidden lg:flex flex-col gap-6 items-center">
         {heroCards.map((card, i) => (
-          <div key={i} className={`glass-card p-8 text-center w-56 ${floatClasses[i]}`} style={{ animationDelay: `${i * 500}ms` }}>
+          <div
+            key={i}
+            className={`glass-card-dark p-8 text-center w-56 ${floatClasses[i]}`}
+            style={{ animationDelay: `${i * 500}ms` }}
+          >
             <span className="text-4xl mb-3 block">{card.icon}</span>
-            <span className="font-display font-semibold text-foreground">{card.label}</span>
+            <span className="font-display font-semibold text-white">{card.label}</span>
           </div>
         ))}
       </div>
@@ -70,25 +74,21 @@ const problems = [
 ];
 
 const ProblemSection = () => (
-  <section id="problem" className="py-24 relative">
+  <section id="problem" className="py-24 bg-secondary">
     <div className="container">
       <ScrollReveal>
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">The Problem</p>
-          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">The Problem With Contract Operations</h2>
+          <p className="text-primary font-display font-semibold text-sm uppercase tracking-widest mb-3">The Problem</p>
+          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4 tracking-tight">The Problem With Contract Operations</h2>
         </div>
       </ScrollReveal>
-      <div className="max-w-3xl mx-auto space-y-6">
+      <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
         {problems.map((p, i) => (
           <ScrollReveal key={i} delay={i * 100}>
-            <div
-              className={`flex items-start gap-6 glass-card p-6 hover:border-primary/30 transition-all duration-300 ${
-                i % 2 === 1 ? "md:ml-16" : "md:mr-16"
-              }`}
-            >
-              <span className="text-4xl shrink-0">{p.icon}</span>
+            <div className="bg-background rounded-xl border border-border p-6 shadow-sm hover:shadow-md transition-all duration-300 flex items-start gap-4">
+              <span className="text-3xl shrink-0">{p.icon}</span>
               <div>
-                <h3 className="font-display text-lg font-semibold mb-1">{p.title}</h3>
+                <h3 className="font-display text-lg font-semibold mb-1 tracking-tight">{p.title}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">{p.desc}</p>
               </div>
             </div>
@@ -107,15 +107,12 @@ const steps = [
 ];
 
 const SolutionSection = () => (
-  <section id="solution" className="py-24 relative">
-    <div className="absolute inset-0 opacity-10">
-      <div className="absolute top-1/2 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary to-transparent" />
-    </div>
-    <div className="container relative">
+  <section id="solution" className="py-24 bg-background">
+    <div className="container">
       <ScrollReveal>
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">Solution</p>
-          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">How PostSign Works</h2>
+          <p className="text-primary font-display font-semibold text-sm uppercase tracking-widest mb-3">Solution</p>
+          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4 tracking-tight">How PostSign Works</h2>
         </div>
       </ScrollReveal>
       <div className="relative max-w-2xl mx-auto">
@@ -127,8 +124,8 @@ const SolutionSection = () => (
                 <div className="w-16 h-16 rounded-full bg-primary/10 border border-primary/30 flex items-center justify-center shrink-0 relative z-10">
                   <span className="font-display text-xl font-bold text-primary">{step.num}</span>
                 </div>
-                <div className="glass-card p-6 flex-1 hover:glow-teal-sm transition-all duration-300">
-                  <h3 className="font-display text-lg font-semibold mb-1">{step.title}</h3>
+                <div className="bg-background rounded-xl border border-border p-6 flex-1 shadow-sm hover:shadow-md transition-all duration-300">
+                  <h3 className="font-display text-lg font-semibold mb-1 tracking-tight">{step.title}</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed">{step.desc}</p>
                 </div>
               </div>
@@ -142,44 +139,28 @@ const SolutionSection = () => (
 
 const benefits = [
   { icon: "⚡", title: "Save Time", desc: "Eliminate manual extraction. Get structured contract data in seconds." },
-  {
-    icon: "🛡️",
-    title: "Prevent Missed Deadlines",
-    desc: "Never miss an obligation. Smart reminders keep everyone on track.",
-  },
-  {
-    icon: "👥",
-    title: "Clear Accountability",
-    desc: "Assign responsibilities with full visibility across your team.",
-  },
+  { icon: "🛡️", title: "Prevent Missed Deadlines", desc: "Never miss an obligation. Smart reminders keep everyone on track." },
+  { icon: "👥", title: "Clear Accountability", desc: "Assign responsibilities with full visibility across your team." },
   { icon: "📊", title: "Better Insights", desc: "Understand your contract obligations at a glance with dashboards." },
-  {
-    icon: "🔒",
-    title: "Audit Ready",
-    desc: "Complete audit trail of all extractions, assignments, and approvals.",
-  },
-  {
-    icon: "🔄",
-    title: "Seamless Integration",
-    desc: "Integrates with your existing contract management and project tools.",
-  },
+  { icon: "🔒", title: "Audit Ready", desc: "Complete audit trail of all extractions, assignments, and approvals." },
+  { icon: "🔄", title: "Seamless Integration", desc: "Integrates with your existing contract management and project tools." },
 ];
 
 const BenefitsSection = () => (
-  <section id="benefits" className="py-24">
+  <section id="benefits" className="py-24 bg-secondary">
     <div className="container">
       <ScrollReveal>
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">Benefits</p>
-          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">Why Teams Choose PostSign</h2>
+          <p className="text-primary font-display font-semibold text-sm uppercase tracking-widest mb-3">Benefits</p>
+          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4 tracking-tight">Why Teams Choose PostSign</h2>
         </div>
       </ScrollReveal>
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
         {benefits.map((b, i) => (
           <ScrollReveal key={i} delay={i * 80}>
-            <div className="glass-card p-8 hover:border-primary/30 transition-all duration-300 group">
+            <div className="bg-background rounded-xl border border-border p-8 shadow-sm hover:shadow-md transition-all duration-300 group">
               <span className="text-4xl mb-4 block">{b.icon}</span>
-              <h3 className="font-display text-lg font-semibold mb-2">{b.title}</h3>
+              <h3 className="font-display text-lg font-semibold mb-2 tracking-tight">{b.title}</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">{b.desc}</p>
             </div>
           </ScrollReveal>
@@ -208,21 +189,21 @@ const features = [
 ];
 
 const FeaturesSection = () => (
-  <section id="features" className="py-24 relative">
+  <section id="features" className="py-24 bg-background">
     <div className="container">
       <ScrollReveal>
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">Features</p>
-          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">Powerful Features</h2>
+          <p className="text-primary font-display font-semibold text-sm uppercase tracking-widest mb-3">Features</p>
+          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4 tracking-tight">Powerful Features</h2>
         </div>
       </ScrollReveal>
       <div className="space-y-6 max-w-4xl mx-auto">
         {features.map((f, i) => (
           <ScrollReveal key={i} delay={i * 120}>
-            <div className="gradient-border rounded-xl p-8 flex items-start gap-6 hover:glow-teal-sm transition-all duration-300">
-              <span className="font-display text-6xl font-bold text-primary/20 leading-none shrink-0">0{f.num}</span>
+            <div className="gradient-border rounded-xl p-8 flex items-start gap-6 hover:shadow-md transition-all duration-300">
+              <span className="font-display text-6xl font-bold text-primary/15 leading-none shrink-0">0{f.num}</span>
               <div>
-                <h3 className="font-display text-xl font-semibold mb-2">{f.title}</h3>
+                <h3 className="font-display text-xl font-semibold mb-2 tracking-tight">{f.title}</h3>
                 <p className="text-muted-foreground text-sm leading-relaxed">{f.desc}</p>
               </div>
             </div>
@@ -234,19 +215,19 @@ const FeaturesSection = () => (
 );
 
 const CTASection = () => (
-  <section className="py-32 relative">
+  <section className="py-32 relative hero-gradient">
     <div className="absolute inset-0 opacity-20">
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-primary/20 rounded-full blur-[150px]" />
     </div>
     <div className="container relative text-center max-w-3xl mx-auto">
       <ScrollReveal>
-        <h2 className="font-display text-4xl md:text-5xl font-bold mb-6">
+        <h2 className="font-display text-4xl md:text-5xl font-bold mb-6 text-secondary tracking-tight">
           Ready to Transform Your <span className="text-gradient">Contract Operations?</span>
         </h2>
-        <p className="text-muted-foreground text-lg mb-10 max-w-xl mx-auto">
+        <p className="text-slate-400 text-lg mb-10 max-w-xl mx-auto">
           Join teams that are saving hours every week with PostSign
         </p>
-        <Button size="lg" className="gap-2 glow-teal" asChild>
+        <Button size="lg" className="gap-2 rounded-xl shadow-md" asChild>
           <a href="#contact">
             Get Started <ArrowRight className="w-4 h-4" />
           </a>
