@@ -42,7 +42,7 @@ const HeroSection = () => (
             style={{ animationDelay: `${i * 500}ms` }}
           >
             <span className="text-4xl mb-3 block">{card.icon}</span>
-            <span className="font-display font-semibold text-white">{card.label}</span>
+            <span className="font-display font-semibold text-slate-50">{card.label}</span>
           </div>
         ))}
       </div>
