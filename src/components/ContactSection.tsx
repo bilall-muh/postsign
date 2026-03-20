@@ -23,33 +23,33 @@ const ContactSection = () => {
   };
 
   return (
-    <section id="contact" className="py-24">
+    <section id="contact" className="py-24 bg-background">
       <div className="container max-w-2xl">
         <ScrollReveal>
           <div className="text-center mb-12">
-            <p className="text-primary font-display font-semibold text-sm uppercase tracking-wider mb-3">Contact</p>
-            <h2 className="font-display text-3xl md:text-4xl font-bold mb-4">Get In Touch</h2>
+            <p className="text-primary font-display font-semibold text-sm uppercase tracking-widest mb-3">Contact</p>
+            <h2 className="font-display text-3xl md:text-4xl font-bold mb-4 tracking-tight">Get In Touch</h2>
             <p className="text-muted-foreground">Have questions? We'd love to hear from you.</p>
           </div>
         </ScrollReveal>
 
         <ScrollReveal delay={100}>
-          <form onSubmit={handleSubmit} className="glass-card p-8 space-y-6">
+          <form onSubmit={handleSubmit} className="bg-background rounded-xl border border-border p-8 shadow-sm space-y-6">
             <div className="grid sm:grid-cols-2 gap-4">
               <div className="space-y-2">
                 <Label htmlFor="name">Name</Label>
-                <Input id="name" placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} required />
+                <Input id="name" placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} className="h-11 rounded-xl bg-secondary/50" required />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="email">Email</Label>
-                <Input id="email" type="email" placeholder="you@example.com" value={email} onChange={(e) => setEmail(e.target.value)} required />
+                <Input id="email" type="email" placeholder="you@example.com" value={email} onChange={(e) => setEmail(e.target.value)} className="h-11 rounded-xl bg-secondary/50" required />
               </div>
             </div>
             <div className="space-y-2">
               <Label htmlFor="message">Message</Label>
-              <Textarea id="message" placeholder="Tell us about your needs..." rows={5} value={message} onChange={(e) => setMessage(e.target.value)} required />
+              <Textarea id="message" placeholder="Tell us about your needs..." rows={5} value={message} onChange={(e) => setMessage(e.target.value)} className="rounded-xl bg-secondary/50" required />
             </div>
-            <Button type="submit" className="w-full gap-2 glow-teal">
+            <Button type="submit" className="w-full gap-2 rounded-xl shadow-md">
               Send Message <Send className="w-4 h-4" />
             </Button>
           </form>
