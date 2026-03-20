@@ -22,7 +22,7 @@ const HeroSection = () => (
     </div>
     <div className="container relative grid lg:grid-cols-2 gap-12 items-center">
       <div className="space-y-8">
-        <h1 className="font-display text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight text-white">
+        <h1 className="font-display text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight text-slate-50">
           Transform Contracts Into <span className="text-gradient">Managed Work</span>
         </h1>
         <p className="text-lg text-slate-400 max-w-lg leading-relaxed">
