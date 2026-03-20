@@ -9,7 +9,7 @@ const team = [
   },
   {
     name: "Muhammad Afzaal Afzal",
-    role: "Co-Founder & CTO",
+    role: "Co-Founder",
     desc: "Full-stack developer with 5+ years building SaaS products.",
     initials: "MA",
   },

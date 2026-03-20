@@ -116,7 +116,6 @@ const SolutionSection = () => (
         </div>
       </ScrollReveal>
       <div className="relative max-w-2xl mx-auto">
-        <div className="absolute left-8 top-0 bottom-0 w-px bg-gradient-to-b from-primary/40 via-primary/20 to-transparent hidden md:block" />
         <div className="space-y-8">
           {steps.map((step, i) => (
             <ScrollReveal key={i} delay={i * 120}>
