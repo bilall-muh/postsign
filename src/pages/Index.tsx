@@ -8,8 +8,8 @@ import SiteFooter from "@/components/SiteFooter";
 
 const heroCards = [
   { icon: "📄", label: "Upload Contract" },
-  { icon: "✨", label: "Extract Obligations" },
-  { icon: "✓", label: "Assign Tasks" },
+  { icon: "🤖", label: "Extract Obligations" },
+  { icon: "✅", label: "Assign Tasks" },
 ];
 
 const floatClasses = ["animate-float", "animate-float-delayed", "animate-float"] as const;
@@ -42,7 +42,7 @@ const HeroSection = () => (
             style={{ animationDelay: `${i * 500}ms` }}
           >
             <span className="text-4xl mb-3 block">{card.icon}</span>
-            <span className="font-display font-semibold text-white">{card.label}</span>
+            <span className="font-display font-semibold text-slate-50">{card.label}</span>
           </div>
         ))}
       </div>
@@ -116,7 +116,6 @@ const SolutionSection = () => (
         </div>
       </ScrollReveal>
       <div className="relative max-w-2xl mx-auto">
-        <div className="absolute left-8 top-0 bottom-0 w-px bg-gradient-to-b from-primary/40 via-primary/20 to-transparent hidden md:block" />
         <div className="space-y-8">
           {steps.map((step, i) => (
             <ScrollReveal key={i} delay={i * 120}>

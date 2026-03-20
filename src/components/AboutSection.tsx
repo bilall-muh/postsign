@@ -3,13 +3,13 @@ import { ScrollReveal } from "@/components/ScrollReveal";
 const team = [
   {
     name: "Bilal Muhammad",
-    role: "Co-Founder & CEO",
+    role: "Co-Founder",
     desc: "AI/ML Engineer obsessed with post-signature workflows.",
     initials: "BM",
   },
   {
     name: "Muhammad Afzaal Afzal",
-    role: "Co-Founder & CTO",
+    role: "Co-Founder",
     desc: "Full-stack developer with 5+ years building SaaS products.",
     initials: "MA",
   },
