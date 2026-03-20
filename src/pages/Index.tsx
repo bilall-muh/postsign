@@ -8,8 +8,8 @@ import SiteFooter from "@/components/SiteFooter";
 
 const heroCards = [
   { icon: "📄", label: "Upload Contract" },
-  { icon: "✨", label: "Extract Obligations" },
-  { icon: "✓", label: "Assign Tasks" },
+  { icon: "🤖", label: "Extract Obligations" },
+  { icon: "✅", label: "Assign Tasks" },
 ];
 
 const floatClasses = ["animate-float", "animate-float-delayed", "animate-float"] as const;
