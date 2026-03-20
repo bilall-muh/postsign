@@ -221,7 +221,7 @@ const CTASection = () => (
     </div>
     <div className="container relative text-center max-w-3xl mx-auto">
       <ScrollReveal>
-        <h2 className="font-display text-4xl md:text-5xl font-bold mb-6 text-white tracking-tight">
+        <h2 className="font-display text-4xl md:text-5xl font-bold mb-6 text-secondary tracking-tight">
           Ready to Transform Your <span className="text-gradient">Contract Operations?</span>
         </h2>
         <p className="text-slate-400 text-lg mb-10 max-w-xl mx-auto">
