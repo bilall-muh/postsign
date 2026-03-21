@@ -8,7 +8,7 @@ import SiteFooter from "@/components/SiteFooter";
 
 const heroCards = [
   { icon: "📄", label: "Upload Contract" },
-  { icon: "🤖", label: "Extract Obligations" },
+  { icon: "🧠", label: "Extract Obligations" },
   { icon: "✅", label: "Assign Tasks" },
 ];
 
