@@ -44,11 +44,8 @@ const SiteNavbar = () => {
             </SheetTrigger>
             <SheetContent side="right" className="w-[85vw] sm:max-w-sm border-border">
               <div className="flex h-full flex-col">
-                <div className="flex items-center gap-2 border-b border-border pb-6">
-                  <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-                    <Gavel className="w-4 h-4 text-primary-foreground" />
-                  </div>
-                  <span className="font-display font-bold text-xl text-foreground">PostSign</span>
+                <div className="flex items-center border-b border-border pb-6">
+                  <img src={logo} alt="PostSign" className="h-8" />
                 </div>
 
                 <div className="flex flex-1 flex-col gap-2 py-6">
