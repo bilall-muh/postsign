@@ -1,7 +1,8 @@
-import { Menu, Gavel } from "lucide-react";
+import { Menu } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import logo from "@/assets/logo.png";
 
 const navLinks = [
   { label: "Problem", href: "#problem" },
@@ -16,11 +17,8 @@ const SiteNavbar = () => {
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-xl border-b border-border">
       <div className="container flex items-center justify-between h-16 gap-4">
-        <a href="#" className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-            <Gavel className="w-4 h-4 text-primary-foreground" />
-          </div>
-          <span className="font-display font-bold text-xl text-foreground">PostSign</span>
+        <a href="#" className="flex items-center">
+          <img src={logo} alt="PostSign" className="h-8" />
         </a>
 
         <div className="hidden md:flex items-center gap-8 text-sm text-muted-foreground">
