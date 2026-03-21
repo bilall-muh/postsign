@@ -45,7 +45,7 @@ const SiteNavbar = () => {
             <SheetContent side="right" className="w-[85vw] sm:max-w-sm border-border">
               <div className="flex h-full flex-col">
                 <div className="flex items-center border-b border-border pb-6">
-                  <img src={logo} alt="PostSign" className="h-20" />
+                  <img src={logo} alt="PostSign" style={{ height: '110px' }} />
                 </div>
 
                 <div className="flex flex-1 flex-col gap-2 py-6">
