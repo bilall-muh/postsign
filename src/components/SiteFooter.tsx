@@ -1,11 +1,10 @@
-import { Gavel } from "lucide-react";
 import { Link } from "react-router-dom";
+import logo from "@/assets/logo.png";
 
 const footerLinks = [
   { label: "Problem", href: "#problem" },
   { label: "Solution", href: "#solution" },
   { label: "Benefits", href: "#benefits" },
-  { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
 ];
 
