@@ -18,7 +18,7 @@ const SiteNavbar = () => {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-xl border-b border-border">
       <div className="container flex items-center justify-between h-16 gap-4">
         <a href="#" className="flex items-center">
-          <img src={logo} alt="PostSign" style={{ height: '110px' }} />
+          <img src={logo} alt="PostSign" style={{ height: '120px' }} />
         </a>
 
         <div className="hidden md:flex items-center gap-8 text-sm text-foreground">
@@ -45,7 +45,7 @@ const SiteNavbar = () => {
             <SheetContent side="right" className="w-[85vw] sm:max-w-sm border-border">
               <div className="flex h-full flex-col">
                 <div className="flex items-center border-b border-border pb-6">
-                  <img src={logo} alt="PostSign" style={{ height: '110px' }} />
+                  <img src={logo} alt="PostSign" style={{ height: '120px' }} />
                 </div>
 
                 <div className="flex flex-1 flex-col gap-2 py-6">
