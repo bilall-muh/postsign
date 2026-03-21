@@ -19,7 +19,7 @@ const SiteFooter = () => (
       <div className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
         <div className="space-y-3">
           <a href="#" className="flex items-center w-fit">
-            <img src={logo} alt="PostSign" className="h-10" />
+            <img src={logo} alt="PostSign" className="h-20" />
           </a>
           <p className="max-w-sm text-sm text-muted-foreground">
             Turn signed contracts into trackable obligations, accountable owners, and executed work.
