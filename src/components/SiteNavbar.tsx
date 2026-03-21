@@ -21,9 +21,9 @@ const SiteNavbar = () => {
           <img src={logo} alt="PostSign" className="h-8" />
         </a>
 
-        <div className="hidden md:flex items-center gap-8 text-sm text-muted-foreground">
+        <div className="hidden md:flex items-center gap-8 text-sm text-foreground">
           {navLinks.map((link) => (
-            <a key={link.href} href={link.href} className="hover:text-foreground transition-colors">
+            <a key={link.href} href={link.href} className="hover:text-primary transition-colors">
               {link.label}
             </a>
           ))}
