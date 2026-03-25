@@ -70,7 +70,7 @@ const ContactSection = () => {
               Get In Touch
             </h2>
             <p className="text-muted-foreground">
-              Have questions about LIVELAW? We'd love to hear from you.
+              Have questions about PostSign? We'd love to hear from you.
             </p>
           </div>
         </ScrollReveal>
