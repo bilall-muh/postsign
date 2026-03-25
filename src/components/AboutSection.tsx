@@ -41,8 +41,8 @@ const AboutSection = () => (
           {team.map((member, i) => (
             <ScrollReveal key={i} delay={i * 150}>
               <div className="bg-background rounded-xl border border-border p-8 text-center shadow-sm hover:shadow-md transition-all duration-300 group">
-                <div className="w-20 h-20 rounded-full bg-primary/10 border-2 border-primary/30 flex items-center justify-center mx-auto mb-5 group-hover:border-primary/60 transition-colors">
-                  <span className="font-display text-2xl font-bold text-primary">{member.initials}</span>
+                <div className="w-20 h-20 rounded-full border-2 border-primary/30 overflow-hidden mx-auto mb-5 group-hover:border-primary/60 transition-colors">
+                  <img src={member.photo} alt={member.name} className="w-full h-full object-cover" />
                 </div>
                 <h3 className="font-display text-xl font-semibold mb-1 tracking-tight">{member.name}</h3>
                 <p className="text-primary text-sm font-medium mb-3">{member.role}</p>
