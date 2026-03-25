@@ -1,4 +1,5 @@
 import { ScrollReveal } from "@/components/ScrollReveal";
+import { Linkedin } from "lucide-react";
 import afzaalPhoto from "@/assets/afzaal.jpeg";
 import bilalPhoto from "@/assets/bilal.jpg";
 
@@ -8,12 +9,14 @@ const team = [
     role: "Co-Founder",
     desc: "AI/ML Engineer obsessed with post-signature workflows.",
     photo: bilalPhoto,
+    linkedin: "https://www.linkedin.com/in/muhammad-bilal-mmb/",
   },
   {
     name: "Muhammad Afzaal Afzal",
     role: "Co-Founder",
     desc: "Full-stack developer with 5+ years building SaaS products.",
     photo: afzaalPhoto,
+    linkedin: "https://www.linkedin.com/in/m-afzaal-afzal-257bba197/",
   },
 ];
 
@@ -46,7 +49,15 @@ const AboutSection = () => (
                 </div>
                 <h3 className="font-display text-xl font-semibold mb-1 tracking-tight">{member.name}</h3>
                 <p className="text-primary text-sm font-medium mb-3">{member.role}</p>
-                <p className="text-muted-foreground text-sm leading-relaxed">{member.desc}</p>
+                <p className="text-muted-foreground text-sm leading-relaxed mb-4">{member.desc}</p>
+                <a
+                  href={member.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
+                >
+                  <Linkedin className="w-4 h-4" />
+                </a>
               </div>
             </ScrollReveal>
           ))}

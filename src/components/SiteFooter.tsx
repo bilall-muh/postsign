@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { Linkedin, Instagram, Twitter } from "lucide-react";
 import logo from "@/assets/logo.png";
 
 const footerLinks = [
@@ -13,6 +14,12 @@ const legalLinks = [
   { label: "Terms & Conditions", href: "/terms-and-conditions" },
 ];
 
+const socialLinks = [
+  { icon: Linkedin, href: "#", label: "LinkedIn" },
+  { icon: Instagram, href: "#", label: "Instagram" },
+  { icon: Twitter, href: "#", label: "X" },
+];
+
 const SiteFooter = () => (
   <footer className="border-t border-border py-12 bg-background">
     <div className="container space-y-8">
@@ -24,6 +31,20 @@ const SiteFooter = () => (
           <p className="max-w-sm text-sm text-muted-foreground">
             Turn signed contracts into trackable obligations, accountable owners, and executed work.
           </p>
+          <div className="flex items-center gap-3 pt-2">
+            {socialLinks.map((social) => (
+              <a
+                key={social.label}
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
+                aria-label={social.label}
+              >
+                <social.icon className="w-4 h-4" />
+              </a>
+            ))}
+          </div>
         </div>
 
         <div className="grid gap-8 sm:grid-cols-2">
