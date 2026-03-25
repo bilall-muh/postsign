@@ -126,7 +126,7 @@ const steps = [
   { num: 1, title: "Upload Contract", desc: "Upload your signed PDF contracts directly to PostSign" },
   { num: 2, title: "Extract Obligations", desc: "AI automatically extracts key obligations, dates, and parties" },
   { num: 3, title: "Review & Assign", desc: "Review extracted data and assign tasks to team members" },
-  { num: 4, title: "Track & Execute", desc: "Monitor execution, get reminders, and maintain audit trails" },
+  { num: 4, title: "Track & Push", desc: "Monitor execution, get reminders, maintain audit trails, and push to Jira or Slack" },
 ];
 
 const SolutionSection = () => (
@@ -165,7 +165,7 @@ const benefits = [
   { icon: "👥", title: "Clear Accountability", desc: "Assign responsibilities with full visibility across your team." },
   { icon: "📊", title: "Better Insights", desc: "Understand your contract obligations at a glance with dashboards." },
   { icon: "🔒", title: "Audit Ready", desc: "Complete audit trail of all extractions, assignments, and approvals." },
-  { icon: "🔄", title: "Seamless Integration", desc: "Integrates with your existing contract management and project tools." },
+  { icon: "🔄", title: "Seamless Integration", desc: "Integrates with your existing contract management and project tools like Jira or Slack." },
 ];
 
 const BenefitsSection = () => (
