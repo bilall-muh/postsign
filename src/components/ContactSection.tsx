@@ -38,7 +38,7 @@ const ContactSection = () => {
       if (response.ok) {
         toast({ 
           title: "Success!", 
-          description: "Thank you! Your message has been sent to the LIVELAW team." 
+          description: "Thank you! Your message has been sent to the PostSign team." 
         });
         // Clear the form fields after success
         setName("");

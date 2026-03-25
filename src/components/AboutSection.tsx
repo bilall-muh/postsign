@@ -7,7 +7,7 @@ const team = [
   {
     name: "Bilal Muhammad",
     role: "Co-Founder",
-    desc: "AI/ML Engineer obsessed with post-signature workflows.",
+    desc: "ML Engineer, obsessed with post-signature workflows.",
     photo: bilalPhoto,
     linkedin: "https://www.linkedin.com/in/muhammad-bilal-mmb/",
   },
