@@ -247,7 +247,7 @@ const CTASection = () => (
           Ready to Transform Your <span className="text-gradient">Contract Operations?</span>
         </h2>
         <p className="text-slate-400 text-lg mb-10 max-w-xl mx-auto">
-          Join teams that are saving hours every week with PostSign
+          Get Early Access Now and Stop Missing Deadlines.
         </p>
         <Button size="lg" className="gap-2 rounded-xl shadow-md" asChild>
           <a href="#contact">
