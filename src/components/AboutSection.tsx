@@ -1,17 +1,19 @@
 import { ScrollReveal } from "@/components/ScrollReveal";
+import afzaalPhoto from "@/assets/afzaal.jpeg";
+import bilalPhoto from "@/assets/bilal.jpg";
 
 const team = [
   {
     name: "Bilal Muhammad",
     role: "Co-Founder",
     desc: "AI/ML Engineer obsessed with post-signature workflows.",
-    initials: "BM",
+    photo: bilalPhoto,
   },
   {
     name: "Muhammad Afzaal Afzal",
     role: "Co-Founder",
     desc: "Full-stack developer with 5+ years building SaaS products.",
-    initials: "MA",
+    photo: afzaalPhoto,
   },
 ];
 
