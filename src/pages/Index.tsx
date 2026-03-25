@@ -34,15 +34,38 @@ const HeroSection = () => (
           </a>
         </Button>
       </div>
-      <div className="hidden lg:flex flex-col gap-6 items-center">
+      <div className="hidden lg:flex flex-col items-center relative">
         {heroCards.map((card, i) => (
-          <div
-            key={i}
-            className={`glass-card-dark p-8 text-center w-56 ${floatClasses[i]}`}
-            style={{ animationDelay: `${i * 500}ms` }}
-          >
-            <span className="text-4xl mb-3 block">{card.icon}</span>
-            <span className="font-display font-semibold text-slate-50">{card.label}</span>
+          <div key={i} className="flex flex-col items-center">
+            <div
+              className={`glass-card-dark p-8 text-center w-56 ${floatClasses[i]} relative z-10`}
+              style={{ animationDelay: `${i * 500}ms` }}
+            >
+              <span className="text-4xl mb-3 block">{card.icon}</span>
+              <span className="font-display font-semibold text-slate-50">{card.label}</span>
+            </div>
+            {i < heroCards.length - 1 && (
+              <svg
+                width="120"
+                height="60"
+                viewBox="0 0 120 60"
+                fill="none"
+                className={`my-1 ${i === 0 ? 'self-start ml-8' : 'self-end mr-8'}`}
+                style={{ transform: i === 0 ? 'scaleX(1)' : 'scaleX(-1)' }}
+              >
+                <path
+                  d="M60 0 C60 30, 110 30, 110 55"
+                  stroke="hsl(var(--primary) / 0.5)"
+                  strokeWidth="2"
+                  strokeDasharray="6 4"
+                  fill="none"
+                />
+                <polygon
+                  points="104,50 110,60 116,50"
+                  fill="hsl(var(--primary) / 0.5)"
+                />
+              </svg>
+            )}
           </div>
         ))}
       </div>
